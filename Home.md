@@ -25,8 +25,8 @@ Okay|Awful|Bliss|
 ### This is a long title
 
 <div align="left">
-      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
-         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      <a href="https://www.youtube.com/watch?v=MpzrY1D0sBs">
+         <img src="https://img.youtube.com/vi/MpzrY1D0sBs/0.jpg" style="width:100%;">
       </a>
 </div>
 
