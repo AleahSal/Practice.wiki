@@ -12,6 +12,8 @@ Okay|Awful|Bliss|
 
 ## Heading 2
 
+![](https://github.com/AleahSal/Practice/blob/main/Artemis.jpg)
+
 [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
 
 
