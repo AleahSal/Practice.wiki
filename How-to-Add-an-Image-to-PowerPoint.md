@@ -8,6 +8,8 @@ To add an image to a slide:
 
 1) Click on the Insert tab
 2) Click on Pictures
+
+
 3) Choose from 1 of 3 options (from device, stock image, online image)
 4) Select the image to use and click Insert
 
