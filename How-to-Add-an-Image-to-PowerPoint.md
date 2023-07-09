@@ -1,6 +1,8 @@
+_Disclaimer: This is example software documentation and help content on GitHub Wiki for Melody Plan's technical writing portfolio. Melody Plan is not affiliated with Discord in any way. This is for example purposes only. Content in this guide may be incorrect or outdated as of July 9, 2023._
+
 ## Add an Image to PowerPoint
 ### Summary
-User will learn how to add an image to PowerPoint.
+Learn how to add an image to PowerPoint.
 ### Detailed Overview
 To add an image to a slide:
 
