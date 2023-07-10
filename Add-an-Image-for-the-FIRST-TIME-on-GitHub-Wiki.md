@@ -3,7 +3,7 @@ _Disclaimer: This is example software documentation and help content on GitHub W
 ## Add an image to your wiki page for the FIRST TIME!  For a guide on how to add an image after the first time, click [_here_](https://github.com/AleahSal/Practice/wiki/Add-an-Image-to-GitHub-Wiki-Page).
 
 
-# Quick Guideline
+# Detailed Overview
 
 ## Step 1- In your repository, click on the _Code_ tab and click _Uploading an Existing File_ in the _Quick setup_ section.
 
