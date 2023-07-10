@@ -2,7 +2,7 @@ _Disclaimer: This is example software documentation and help content on GitHub W
 
 ### How to add an Image to your GitHub Wiki Page
 
-Here you will learn how to add an image to your GitHub Wiki page _after having done it once before_.  To see a guide for first-time setup, click _here_. (CREATE AND ADD LINK FOR THIS PART!)
+Here you will learn how to add an image to your GitHub Wiki page _after having done it once before_.  To see a guide for first-time setup, click [_here_](https://github.com/AleahSal/Practice/wiki/Add-an-Image-for-the-FIRST-TIME-on-GitHub-Wiki). 
 
 ## Detailed Overview
 
