@@ -15,7 +15,7 @@ Here you will learn how to add an image to your GitHub Wiki page _after having d
 ![](https://github.com/AleahSal/Practice/blob/main/Add%20Image%20GitHub.jpg)
 
 # Step 3- If selecting Upload Files: Click _Choose your Files_, insert your chosen image and click _Commit Changes_
-Creating a New File allows you to enter the file contents manually.
+### *Creating a New File allows you to enter the file contents manually.
 
 ![](https://github.com/AleahSal/Practice/blob/main/Choose%20Files%20Commit%20GitHub.jpg)
 
